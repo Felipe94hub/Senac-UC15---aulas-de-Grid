@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 2 - Linhas e Span</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 24px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+        }
+
+        h2 {
+            margin: 32px 0 8px;
+            font-size: 18px;
+        }
+
+        code {
+            background: #eef2f4;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        .item {
+            padding: 16px;
+            background: #1e3a5f;
+            color: white;
+            text-align: center;
+            border-radius: 6px;
+        }
+        .grade{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            grid-auto-rows: 120px; /* alturas de cadas linha criada */
+        }
+
+        .grande{
+            grid-column: span 2;
+            grid-row: span 2;
+            background: orange;
+        }
+        .largo{
+            grid-column: span 2;
+            background: green;
+        }
+
+        /* por número de linha: de 1 até ultima */
+
+        .faixa{
+            grid-column: 1 / -1;
+            background: purple;
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Exemplo 2 -  Linhas e Span</h1>
+    <p>Abra a F12 e clique em no selo <b>grid</b> ao lado do container para ver as linhas numeradas.</p>
+    <div class="grade">
+        <div class="item grande">grande : span 2 / span2</div>
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item largo">largo: span2</div>
+        <div class="item faixa">faixa: grid-column: 1 / -1</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+    </div>
+
+
+
+
+</body>
+
+</html>

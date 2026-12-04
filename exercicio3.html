@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 3 - Áeras nomeadas</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 24px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+        }
+
+        .pagina{
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 220px 1fr 220px;
+            grid-template-rows: auto 1fr auto;
+            grid-template-areas:
+                "topo topo topo"
+                "menu conteudo anuncio"
+                "rodape rodape rodape"
+            ;
+            gap: 8px;
+        }
+
+        .pagina > * {padding: 16px;}
+        header{grid-area: topo; background: #1e3a5f; color: white; font-weight: bold;}
+        nav{grid-area: menu; background: #2f6f4f; color: white; font-weight: bold;}
+        main{grid-area: conteudo; background: orange; color: white; font-weight: bold;}
+        aside{grid-area: anuncio; background: purple; color: white; font-weight: bold;}
+        footer{grid-area: Rodapé; background: gray; color: white; font-weight: bold;}
+        @media(max-width: 768px){
+            .pagina{
+                grid-template-columns: 1fr;
+                grid-template-rows: auto auto 1fr auto auto;
+                grid-area: 
+                "topo"
+                "menu"
+                "conteudo"
+                "anuncio"
+                "rodape"
+                
+                ;
+            }
+        }
+
+
+
+    </style>
+</head>
+
+<body>
+    <div class="pagina">
+        <header>topo</header>
+        <nav>Menu</nav>
+        <main>contéudo - dominuia a janela até 768 px e as áreas reorganizarem</main>
+        <aside>Anuncio</aside>
+        <footer>Rodapé</footer>
+    </div>
+
+</body>
+
+</html>
